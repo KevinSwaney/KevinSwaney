@@ -16,6 +16,16 @@ Daily threat intel: [kevintswaney.com](https://kevintswaney.com)
 - [ai-security-defenders](https://github.com/KevinSwaney/ai-security-defenders): a curated list for defenders securing AI in the enterprise
 - [kev-watcher](https://github.com/KevinSwaney/kev-watcher): diff the CISA Known Exploited Vulnerabilities catalog and list what is new
 
+## Trainings I have taken and walked away with real value from
+
+Free or low-cost training I have worked through myself and recommend to anyone building AI security skills:
+
+- [OWASP Top 10 for LLM Applications](https://www.youtube.com/watch?v=gUNXZMcd2jU) (IBM Technology, Jeff Crume): the plain-English walkthrough of the ten LLM risks every security team should be able to name.
+- [AI Security University, Introduction to AI Security](https://aisec.university/courses): structured intro with a certificate and CPE credit.
+- [AAISM course video](https://www.youtube.com/watch?v=U5KO2LGeS0k): AI governance and management framing for security leaders.
+- [Microsoft Applied Skills: Secure AI solutions in the cloud](https://learn.microsoft.com/en-us/credentials/applied-skills/secure-ai-solutions-in-the-cloud/): free hands-on lab, credential on completion.
+- [Hugging Face AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction.md): free, certificate at the fundamentals level, the best way I have found to understand what agents actually do before you secure them.
+
 ## Find me
 
 - Website: https://kevintswaney.com
